@@ -1,0 +1,9 @@
+#model_name: qwen3:32b
+#model_name: qwen3:8b
+#model_name: qwen3:1.7b
+#model_name: qwen2.5:7b
+#model_name: deepseek-v3.1:671b-cloud
+model_name: qwen3.5:4b
+embedding_name: bge-m3:latest
+server_url: http://127.0.0.1:11434
+reporter_prompt_path: prompts/report_prompt.txt
