@@ -1,0 +1,35 @@
+# ===== Python 编译缓存 =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===== Python 打包产物 =====
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== 虚拟环境 =====
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+
+# ===== 日志文件 =====
+logs/
+*.log
+
+# ===== IDE / 编辑器配置 =====
+.idea/
+.vscode/
+.trae/
+
+# ===== 环境变量与密钥（禁止入库） =====
+.env
+.env.*
+
+# ===== 操作系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
